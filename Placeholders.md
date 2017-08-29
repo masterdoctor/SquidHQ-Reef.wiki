@@ -1,5 +1,7 @@
 The messages and commands in this plugin support placeholders.
 
+* [General](#general)
+
 # General
 
 * `{player}` - The name of the player that triggered the event.
