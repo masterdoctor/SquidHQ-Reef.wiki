@@ -1,4 +1,4 @@
-Welcome to the plugin wiki!
+Welcome to the SquidHQ Reef wiki!
 
 <h2><a href="https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders">Placeholders</a></h2>
 
