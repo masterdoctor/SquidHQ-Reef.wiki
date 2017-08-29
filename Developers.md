@@ -1,7 +1,7 @@
 # SquidHQ Reef | Developer API
 SquidHQ Reef has deprecated the main API in favor of it's own, which is documented here.
 
-* [Including SquidHQ Reef in your project](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Developers/#including-squidhq-reef-in-your-project)
+* [Including SquidHQ Reef in your project](#including-squidhq-reef-in-your-project)
 * Getting an instance
 * API Methods
     * Checking if a player is using SquidHQ
