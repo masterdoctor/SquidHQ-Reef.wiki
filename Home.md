@@ -2,7 +2,10 @@ Welcome to the SquidHQ Reef wiki!
 
 <h2><a href="https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders">Placeholders</a></h2>
 
-* [General](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders#general)
+* [Integration](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders#integration)
+    * [PlaceholderAPI](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders#placeholderapi)
+* [Messages and Commands](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders#messages-and-commands)
+    * [Internal Placeholders](https://github.com/masterdoctor/SquidHQ-Reef/wiki/Placeholders#internal-placeholders)
 
 <h2><a href="https://github.com/masterdoctor/SquidHQ-Reef/wiki/Developers">Developers</a></h2>
 
