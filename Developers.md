@@ -1,11 +1,15 @@
 # SquidHQ Reef | Developer API
-SquidHQ Reef has deprecated the main API in favor of it's own, which is documented here.
 
 * [Including SquidHQ Reef in your project](#including-squidhq-reef-in-your-project)
 * [Getting an instance](#getting-an-instance)
 * [API Methods](#api-methods)
     * [Checking if a player is using SquidHQ](#checking-if-a-player-is-using-squidhq)
     * [Getting a list of players using SquidHQ](#getting-a-list-of-players-using-squidhq)
+
+***
+
+
+SquidHQ Reef has deprecated the main API in favor of it's own, which is documented here.
 
 ## Including SquidHQ Reef in your project
 You can include SquidHQ by adding the JAR (from releases) or you can use the Clout Team Maven repository by adding it to your `pom.xml`.
