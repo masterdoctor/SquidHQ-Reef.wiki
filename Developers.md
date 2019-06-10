@@ -62,7 +62,7 @@ public void onEnable(){
 
 ## API Methods
 So now - how to actually interact with the API :smile:  
-You can access the generated Javadoc for this project here: http://sam.clout-team.com/projects/squidhq-reef/docs/
+You can access the generated Javadoc for this project here: https://projects.samjakob.com/squidhq-reef/docs/
 
 ### Checking if a player is using SquidHQ
 ```java
